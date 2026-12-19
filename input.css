@@ -1,0 +1,119 @@
+body {
+    font-family: "IBM Plex Mono", monospace;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+body.main {
+    background-color: #b3a7fe;
+}
+
+article,
+main.down,
+#og-layout.end,
+#oneAway,
+#betterLuck,
+#hack-club-help,
+#yellow-row,
+#blue-row,
+#green-row,
+#purple-row,
+.yellow.picked,
+.purple.picked,
+.blue.picked,
+.green.picked {
+    display: none;
+}
+
+article.go,
+#hack-club-help.needed,
+footer {
+    display: flex;
+    flex-direction: column;
+}
+
+article.go {
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 10px;
+}
+
+footer {
+    text-align: center;
+}
+
+#og-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+#oneAway.show {
+    display: block;
+    background-color: black;
+    color: white;
+    opacity: 0.75;
+    padding: 7px;
+    border-radius: 3px;
+    text-align: center;
+}
+
+#betterLuck.time-out {
+    display: block;
+    font-size: 3vh;
+}
+
+.yellow,
+.purple,
+.blue,
+.green {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #efefe6;
+    width: 100px;
+    height: 40px;
+    padding: 10px !important;
+    text-align: center;
+    border-radius: 5%;
+}
+
+.yellow.select,
+.purple.select,
+.blue.select,
+.green.select {
+    background-color: #5a594e;
+    color: white;
+}
+
+#yellow-row.chosen,
+#blue-row.chosen,
+#green-row.chosen,
+#purple-row.chosen {
+    display: flex;
+    flex-direction: column;
+    width: 410px;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+}
+
+#yellow-row.chosen {
+    background-color: #f9df6e;
+}
+
+#purple-row.chosen {
+    background-color: #ba81c4;
+}
+
+#blue-row.chosen {
+    background-color: #b1c4ef;
+}
+
+#green-row.chosen {
+    background-color: #a0c45a;
+}
